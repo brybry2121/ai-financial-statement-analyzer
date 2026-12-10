@@ -1,0 +1,303 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard {
+  padding: 30px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.dashboard-title {
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg,#2563eb,#7c3aed);
+  padding: 25px;
+  border-radius: 20px;
+  font-size: 38px;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(0,0,0,.15);
+  margin-bottom: 40px;
+}
+
+dropdown {
+  width: 100%;
+  padding: 16px 20px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  color: #1e293b;
+
+  background: white;
+
+  border: 2px solid #2563eb;
+  border-radius: 14px;
+
+  box-shadow: 0 6px 18px rgba(37,99,235,.15);
+
+  cursor: pointer;
+
+  transition: all .3s ease;
+}
+
+.dropdown:hover {
+  border-color: #7c3aed;
+
+  box-shadow: 0 10px 25px rgba(124,58,237,.2);
+}
+
+.dropdown:focus {
+  outline: none;
+
+  border-color: #7c3aed;
+
+  box-shadow:
+    0 0 0 4px rgba(124,58,237,.15),
+    0 10px 25px rgba(124,58,237,.2);
+}
+
+
+.health-card {
+
+  background:
+    linear-gradient(
+      135deg,
+      #10b981,
+      #059669
+    );
+
+  color: white;
+
+  text-align: center;
+
+  padding: 30px;
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,.15);
+
+  margin-bottom: 25px;
+}
+
+
+.summary-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.kpi-card {
+  border-radius: 20px;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,.15);
+  transition: all .3s ease;
+  cursor: pointer;
+}
+
+.kpi-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,.2);
+}
+
+.kpi-card h3 {
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.kpi-card p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+
+.section {
+  background: white;
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+}
+
+.section h2 {
+  color: #1f2937;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: linear-gradient(90deg,#1e3a8a,#2563eb);
+  color: white;
+  padding: 15px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+tr:hover {
+  background: #dbeafe;
+}
+.kpi-card:nth-child(1) {
+  background: linear-gradient(135deg,#2563eb,#1e40af);
+}
+
+.kpi-card:nth-child(2) {
+  background: linear-gradient(135deg,#10b981,#047857);
+}
+
+.kpi-card:nth-child(3) {
+  background: linear-gradient(135deg,#8b5cf6,#6d28d9);
+}
+
+.kpi-card:nth-child(4) {
+  background: linear-gradient(135deg,#f59e0b,#b45309);
+}
+
+.kpi-card:nth-child(5) {
+  background: linear-gradient(135deg,#ef4444,#b91c1c);
+}
+.filter-card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.filter-header {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+.dropdown {
+  width: 100%;
+  padding: 16px 18px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  border-radius: 14px;
+
+  border: 2px solid #2563eb;
+
+  background: #f8fafc;
+
+  cursor: pointer;
+
+  transition: all .3s ease;
+}
+
+.dropdown:hover {
+  border-color: #7c3aed;
+}
+
+.dropdown:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+.section h2 {
+  font-size: 24px;
+  color: #1e3a8a;
+
+  margin-top: 0;
+
+  padding-bottom: 10px;
+
+  border-bottom: 3px solid #2563eb;
+}
+.health-card h1{ font-size: 60px; margin: 10px 0; }
+.summary-card {
+
+  background: white;
+
+  border-left: 8px solid #2563eb;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+
+}
+.dashboard-subtitle {
+
+  text-align:center;
+
+  color:#64748b;
+
+  margin-top:-10px;
+
+  margin-bottom:30px;
+
+  font-size:16px;
+
+}
+.ai-card {
+
+  background:
+    linear-gradient(
+      135deg,
+      #0f172a,
+      #1e293b
+    );
+
+  color: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  margin-bottom: 25px;
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,.2);
+
+}
+
+.ai-card h2 {
+
+  color: #60a5fa;
+
+  margin-bottom: 20px;
+
+}
+
+.ai-card p {
+
+  line-height: 1.8;
+
+  margin-bottom: 15px;
+
+}
+.kpi-card:nth-child(6) {
+  background: linear-gradient(135deg, #0ea5e9, #0369a1);
+}
